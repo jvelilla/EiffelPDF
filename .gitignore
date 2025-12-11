@@ -1,0 +1,40 @@
+# EiffelStudio generated files
+EIFGENs/
+*.melted
+*.epr
+
+# Compiled executables
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Build artifacts
+*.o
+*.obj
+*.a
+*.lib
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp

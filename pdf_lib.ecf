@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<system xmlns="http://www.eiffel.com/developers/xml/configuration-1-22-0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.eiffel.com/developers/xml/configuration-1-22-0 http://www.eiffel.com/developers/xml/configuration-1-22-0.xsd" name="pdf_lib" uuid="1F49C3C2-5E90-4107-9102-1234567890AB" library_target="pdf_lib">
+	<target name="pdf_lib">
+		<root all_classes="true"/>
+		<file_rule>
+			<exclude>/CVS$</exclude>
+			<exclude>/EIFGENs$</exclude>
+			<exclude>/\.git$</exclude>
+			<exclude>/\.svn$</exclude>
+		</file_rule>
+		<option>
+			<assertions precondition="true" postcondition="true" check="true" invariant="true" loop="true" supplier_precondition="true"/>
+		</option>
+		<setting name="console_application" value="true"/>
+		<external_include location="$ECF_CONFIG_PATH\spec\include"/>
+		<library name="base" location="$ISE_LIBRARY\library\base\base.ecf"/>
+		<library name="time" location="$ISE_LIBRARY\library\time\time.ecf"/>
+		<cluster name="pdf_core" location=".\src\pdf_core\"/>
+		<cluster name="pdf_writer" location=".\src\pdf_writer\"/>
+		<cluster name="image_handler" location=".\src\image_handler\"/>
+		<cluster name="pdf_encryption" location=".\src\pdf_encryption\"/>
+	</target>
+	<target name="test" extends="pdf_lib">
+		<root class="TEST_APPLICATION" feature="make"/>
+		<library name="testing" location="$ISE_LIBRARY\library\testing\testing.ecf"/>
+		<cluster name="test" location=".\test\"/>
+	</target>
+</system>
